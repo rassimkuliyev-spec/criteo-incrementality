@@ -1,0 +1,3 @@
+scope,control_pct,treatment_pct,difference_pp,relative_difference_pct,low95_pp,high95_pp
+Full release,0.19375880,0.30894611,0.11518731,59.44881177,0.10837662,0.12185181
+100k sample,0.22675737,0.26468720,0.03792983,16.72705456,-0.05764912,0.11216273
